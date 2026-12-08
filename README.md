@@ -263,9 +263,6 @@ Each fresh CLI invocation creates an isolated session under `.agent-runtime/sess
 | Terminal | ANSI-compatible TTY | Required for the interactive Agent timeline |
 | Browser | Current Chromium, Firefox, or Safari | Used by the authenticated Web workbench |
 
-> [!WARNING]
-> Executor tools can run shell commands. Use an isolated host, VM, or container and restrict every run to targets you are explicitly authorized to test.
-
 ---
 
 ## <a id="quick-start"></a>🚀 Quick Start
@@ -550,59 +547,6 @@ npm run test:web
 # Start the Web UI development server
 npm run web:dev
 ```
-
----
-
-## 🔐 Security Disclaimer
-
-**This software is intended for authorized security testing, controlled research, and education only.**
-
-By downloading, installing, or using LuaN1ao, you acknowledge that:
-
-- You must obtain explicit authorization from the owner of every tested system.
-- You are responsible for defining and enforcing the allowed scope.
-- The software can execute shell commands and interact with network services.
-- Sandbox boundaries reduce risk but do not replace host isolation.
-- The software is provided "AS IS" without warranties or guarantees.
-- The maintainers and contributors are not responsible for damage, data loss, or legal consequences caused by misuse.
-
-Run LuaN1ao only in an isolated environment and never target production systems without written authorization.
-
----
-
-## 👥 Contributors
-
-[![Contributors](https://contrib.rocks/image?repo=SanMuzZzZz/LuaN1aoAgent)](https://github.com/SanMuzZzZz/LuaN1aoAgent/graphs/contributors)
-
----
-
-## 🤝 Contribution
-
-Contributions are welcome, including bug reports, runtime tests, documentation, tool integrations, and architecture improvements.
-
-1. Open an [Issue](https://github.com/SanMuzZzZz/LuaN1aoAgent/issues) for bugs or design proposals.
-2. Fork the repository and create a focused branch.
-3. Add tests for every changed Agent or runtime boundary.
-4. Submit a Pull Request with the behavioral change and verification evidence.
-
----
-
-## 📝 License
-
-LuaN1aoAgent v2 is licensed under the [GNU Affero General Public License v3.0](LICENSE) (`AGPL-3.0-only`) for personal and educational use.
-
-**Commercial Use**: If you wish to use this project in a commercial or proprietary environment without the AGPL-3.0 open-source obligations, **please [contact the maintainer](#-contact) to obtain a commercial license.**
-
-**Contributions**: By submitting a Pull Request, you agree that your contributions may be used under both the AGPL-3.0 and the project's commercial license.
-
----
-
-## 📞 Contact
-
-- GitHub Issues: [SanMuzZzZz/LuaN1aoAgent Issues](https://github.com/SanMuzZzZz/LuaN1aoAgent/issues)
-- GitHub Discussions: [SanMuzZzZz/LuaN1aoAgent Discussions](https://github.com/SanMuzZzZz/LuaN1aoAgent/discussions)
-- Email: <1614858685x@gmail.com>
-- WeChat: `SanMuzZzZzZz`
 
 ---
 
